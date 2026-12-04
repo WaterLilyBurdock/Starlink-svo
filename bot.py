@@ -323,7 +323,7 @@ async def show_service_detail(update: Update, context: ContextTypes.DEFAULT_TYPE
         ]
     else:
         keyboard = [
-            [InlineKeyboardButton("Узнать цену / оплатить", callback_data=f"pay_{key}")],
+            [InlineKeyboardButton("Оплатить", callback_data=f"pay_{key}")],
             [InlineKeyboardButton("Назад к услугам", callback_data="services")],
         ]
 
